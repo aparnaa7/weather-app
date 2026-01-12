@@ -1,0 +1,8 @@
+body {
+background-color: lightblue;
+/* 100% of viewport height  */
+height:100vh ;
+display:flex;
+justify-content: center;
+align-items: center;
+}
